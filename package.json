@@ -1,10 +1,10 @@
 {
   "name": "speed-down",
-  "version": "1.0.1",
-  "description": "speed-down, multiple connection(process)",
+  "version": "2.0.0",
+  "description": "speed-down, single-process concurrent chunk downloader with resume support",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test/smoke-test.js"
   },
   "bin": {
     "speed-down": "bin/speed-down"
@@ -17,12 +17,13 @@
     "speed download",
     "split",
     "multipart",
-    "download"
+    "download",
+    "resume"
   ],
   "author": "whisper",
   "license": "BSD",
-  "dependencies": {
-    "request": "^2.88.2",
-    "request-progress": "^3.0.0"
-  }
+  "engines": {
+    "node": ">=14"
+  },
+  "dependencies": {}
 }
